@@ -1,3 +1,3 @@
 Welcome to the Pawsitters wiki!
 
-[schema](schema)
+[Database Schema](Database Schema)
