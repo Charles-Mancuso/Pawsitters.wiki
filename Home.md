@@ -1,3 +1,6 @@
 Welcome to the Pawsitters wiki!
 
-+[Database Schema](database-schema)
+*[Database Schema](database-schema)
+*[Backend Routes](backend-routes)
+*[Frontend Routes](frontend-routes)
+*
