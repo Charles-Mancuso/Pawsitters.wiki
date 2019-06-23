@@ -23,12 +23,12 @@
       15: {
         id: 15,
         username: "christie_b",
-        authoredChirpIds: [12, 25],        
+        authoredReviewIds: [12, 25],        
       },
       27: {
         id: 27,
         username: "bradley_b",
-        authoredChirpIds: [31],
+        authoredReviewIds: [31],
       }
     },
     Likes: {
