@@ -1,1 +1,3 @@
-Welcome to the Rover-Clone wiki!
+Welcome to the Pawsitters wiki!
+
+[schema](schema)
