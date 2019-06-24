@@ -31,13 +31,13 @@
         authoredReviewIds: [31],
       }
     },
-    bookings: {
+    reservations: {
       7: {
-        bookerId: 15,
+        reserverId: 15,
         reservedUserId: 27,
       },
       8: {
-        bookerId: 27,
+        reserverId: 27,
         reservedUserId: 15,
       }
     },
