@@ -1,4 +1,4 @@
-Welcome to the Pawsitters wiki!
+PLACEHOLDER for Pawsitters link
  
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
