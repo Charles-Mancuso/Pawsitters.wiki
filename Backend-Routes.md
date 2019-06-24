@@ -14,7 +14,9 @@
 * `PATCH /api/reservations/:id` - Ability to edit a reservation.
 * `DELETE /api/reservations/:id` - Gives the ability to unreserve a user to dogsit.
 ## `reviews`
-* `POST /api/reviews` - Ability to create a review
+* `GET /api/reviews` - Returns any relevant reviews (filtered by user)
+* `POST /api/user/:id/reviews` - Ability to create a review
+* `PATCH /api/reviews/:id` - Ability to edit a review
 * `DELETE /api/reviews/:id` - Ability to delete a review
 ## `likes`
 * `POST /api/reviews/:review_id/likes` - Gives the ability to like a review.
