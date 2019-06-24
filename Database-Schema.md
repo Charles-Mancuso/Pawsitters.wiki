@@ -43,6 +43,8 @@
 | `drop_in_visits`                 | boolean     |                                |
 | `doggy_day_care`                 | boolean     |                                |
 | `dog_walking`                    | boolean     |                                |
+| `created_at`                     | datetime    | not null                  |
+| `updated_at`                     | datetime    | not null                  |
 
 + sitter_id references users
 + index on `sitter_id`
@@ -57,6 +59,8 @@
 | `drop_in_visits_price`           | integer     |                                |
 | `doggy_day_care_price`           | integer     |                                |
 | `dog_walking_price`              | integer     |                                |
+| `created_at`                     | datetime    | not null                  |
+| `updated_at`                     | datetime    | not null                  |
 
 + sitter_id references users
 + index on `sitter_id`
