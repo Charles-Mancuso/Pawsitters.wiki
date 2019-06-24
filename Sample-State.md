@@ -31,7 +31,21 @@
         authoredReviewIds: [31],
       }
     },
-    Likes: {
+    bookings: {
+      39: {
+        bookerId: 15,
+        Id: 12,
+      },
+      51: {
+        likerId: 15,
+        reviewId: 31,
+      },
+      17: {
+        likerId: 27,
+        reviewId: 25,
+      },
+    },
+    likes: {
       39: {
         likerId: 15,
         reviewId: 12,
