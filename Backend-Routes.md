@@ -2,13 +2,13 @@
 * `GET / StaticPagesController#root`
 # API Endpoints
 ## `users`
-* `GET /api/users` - Used for the User Search feature.
+* `GET /api/users/user_id` - Used for the User Search feature.
 * `POST /api/users` - Use this to sign up a new user.
 ## `session`
 * `POST /api/session` - Logs in a user.
 * `DELETE /api/session` - Logs out a user.
 ## `reservations`
-* `GET /api/users/reservations` - Returns any relevant reservations.
+* `GET /api/reservations` - Returns any relevant reservations.
 * `GET /api/users/:id/reservations/:id` - Returns a reservation connected to its id.
 * `POST /api/users/:id/reservations` - Gives the ability to reserve a user to dogsit.
 * `PATCH /api/users/:id/reservations/:id` - Ability to edit a reservation.
