@@ -11,8 +11,8 @@ Pawsitters is a Rover clone that allows users to book other users as dog sitters
 ## 4. Likes (06/29/19, 2 days)
 * Users are able to leave a like on a review if they're logged in
 * Users are able to see how many times a review has been liked
-## 5. Bookings (06/30/19, 1 day)
-* Users are able to book another user as their dog sitter
+## 5. Reservation (06/30/19, 1 day)
+* Users are able to reserve another user as their dog sitter
 * Lists the time period of the dogs stay
 ## 6. Search User (07/01/19, 1 day)
 * Users are able to search for other users
