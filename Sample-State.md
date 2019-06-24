@@ -32,18 +32,14 @@
       }
     },
     bookings: {
-      39: {
+      7: {
         bookerId: 15,
-        Id: 12,
+        reservedUserId: 27,
       },
-      51: {
-        likerId: 15,
-        reviewId: 31,
-      },
-      17: {
-        likerId: 27,
-        reviewId: 25,
-      },
+      8: {
+        bookerId: 27,
+        reservedUserId: 15,
+      }
     },
     likes: {
       39: {
