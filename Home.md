@@ -1,4 +1,4 @@
-h1 [Pawsitters](https://pawsittersisnotavailable.herokuapp.com/#/)
+[Pawsitters](https://pawsittersisnotavailable.herokuapp.com/#/)
  
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
